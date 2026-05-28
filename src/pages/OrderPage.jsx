@@ -53,7 +53,7 @@ export function OrderPage() {
               </div>
 
               <div className="product-actions">
-                <Link to="tracking.html">
+                <Link to="/track">
                   <button className="track-package-button button-secondary">
                     Track package
                   </button>
@@ -80,7 +80,7 @@ export function OrderPage() {
               </div>
 
               <div className="product-actions">
-                <Link to="tracking.html">
+                <Link to="/track">
                   <button className="track-package-button button-secondary">
                     Track package
                   </button>
@@ -127,7 +127,7 @@ export function OrderPage() {
               </div>
 
               <div className="product-actions">
-                <Link to="tracking.html">
+                <Link to="/track">
                   <button className="track-package-button button-secondary">
                     Track package
                   </button>
