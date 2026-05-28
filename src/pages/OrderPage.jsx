@@ -1,13 +1,14 @@
 import './OrderPage.css'
 import { Header } from '../Components/Header';
 import { Link } from 'react-router-dom';
-export function OrderPage() {
 
+export function OrderPage() {
   return (
     <>
       <title>Orders</title>
+      <link rel="icon" href="/images/order-favicon.png" />
         <Header />
-
+        
       <div className="orders-page">
         <div className="page-title">Your Orders</div>
 

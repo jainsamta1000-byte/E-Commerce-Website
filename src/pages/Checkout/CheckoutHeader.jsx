@@ -1,6 +1,9 @@
 import './CheckoutHeader.css'
 import { Link } from 'react-router-dom';
+
 export function CheckoutHeader() {
+  <link rel="icon" type="image" href="/cart-favicon.svg" />
+
   return (
     <div className="checkout-header">
       <div className="header-content">
