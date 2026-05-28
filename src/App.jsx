@@ -1,8 +1,13 @@
-import {HomePage} from './pages/Home-page'
+import { HomePage } from './pages/Home-page'
+import { Routes, Route } from 'react-router-dom'
 import './App.css'
+
 function App() {
   return (
-    <HomePage />
+    <Routes>
+      <Route path="/" element={<HomePage />} />
+      <Route path="/checkout" element={<h1>Checkout Page</h1>} />
+    </Routes>
   )
 }
 
