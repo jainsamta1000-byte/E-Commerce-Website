@@ -1,12 +1,13 @@
 import './OrderPage.css'
 import { Header } from '../Components/Header';
 import { Link } from 'react-router-dom';
-
+import buyAgainIcon from '../assets/image/icons/buy-again.png';
+import  order from '../assets/image/order.png';
 export function OrderPage() {
   return (
     <>
       <title>Orders</title>
-      <link rel="icon" href="/images/order-favicon.png" />
+      <link rel="icon" type="image/png" href={order} />
         <Header />
         
       <div className="orders-page">
@@ -46,7 +47,7 @@ export function OrderPage() {
                 <button className="buy-again-button button-primary">
                   <img
                     className="buy-again-icon"
-                    src="images/icons/buy-again.png"
+                    src={buyAgainIcon}
                   />
                   <span className="buy-again-message">Add to Cart</span>
                 </button>
@@ -73,7 +74,7 @@ export function OrderPage() {
                 <button className="buy-again-button button-primary">
                   <img
                     className="buy-again-icon"
-                    src="images/icons/buy-again.png"
+                    src={buyAgainIcon}
                   />
                   <span className="buy-again-message">Add to Cart</span>
                 </button>
@@ -120,7 +121,7 @@ export function OrderPage() {
                 <button className="buy-again-button button-primary">
                   <img
                     className="buy-again-icon"
-                    src="images/icons/buy-again.png"
+                    src={buyAgainIcon}
                   />
                   <span className="buy-again-message">Add to Cart</span>
                 </button>

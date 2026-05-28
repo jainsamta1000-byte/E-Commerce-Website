@@ -1,11 +1,13 @@
 import { Header } from "../Components/Header";
 import "./Home-page.css";
-
+import checkmarkIcon from '../assets/image/icons/checkmark.png';
+import home from '../assets/image/home.png';
 export function HomePage() {
   return (
     <>
       <title>Ecommerce Project</title>
-      <link rel="icon" href="/images/home-favicon.png" /> <Header />
+      <link rel="icon" type="image/png" href={home} />
+      <Header />
       <div className="home-page">
         <div className="products-grid">
           <div className="product-container">
@@ -48,7 +50,7 @@ export function HomePage() {
             <div className="product-spacer"></div>
 
             <div className="added-to-cart">
-              <img src="images/icons/checkmark.png" />
+              <img src={checkmarkIcon} />
               Added
             </div>
 
@@ -97,7 +99,7 @@ export function HomePage() {
             <div className="product-spacer"></div>
 
             <div className="added-to-cart">
-              <img src="images/icons/checkmark.png" />
+              <img src={checkmarkIcon} />
               Added
             </div>
 
@@ -146,7 +148,7 @@ export function HomePage() {
             <div className="product-spacer"></div>
 
             <div className="added-to-cart">
-              <img src="images/icons/checkmark.png" />
+              <img src={checkmarkIcon} />
               Added
             </div>
 
