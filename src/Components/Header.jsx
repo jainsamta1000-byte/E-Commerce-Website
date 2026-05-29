@@ -1,17 +1,17 @@
 import './Header.css';
 import { NavLink } from 'react-router-dom';
-
 import logoWhite from '../assets/image/logo-white.png';
 import mobileLogoWhite from '../assets/image/mobile-logo-white.png';
 import searchIcon from '../assets/image/icons/search-icon.png';
 import cartIcon from '../assets/image/icons/cart-icon.png';
 
-export function Header({cart}) {
+export function Header({ cart = [] }) {
   let totalQuantity = 0;
-   cart.forEach(item => {
-      totalQuantity += item.quantity;
-   });
-    return (<div className="header">
+  cart.forEach(item => {
+    totalQuantity += item.quantity;
+  });
+  return (
+    <div className="header">
         <div className="left-section">
           <NavLink to="/" className="header-link">
             <img className="logo" src={logoWhite} />
@@ -38,5 +38,5 @@ export function Header({cart}) {
             <div className="cart-text">Cart</div>
           </NavLink>
         </div>
-      </div>)
+      </div>);
 }
