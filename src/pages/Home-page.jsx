@@ -1,9 +1,15 @@
 import { Header } from "../Components/Header";
 import "./Home-page.css";
+import axios from "axios";
 import checkmarkIcon from "../assets/image/icons/checkmark.png";
 import home from "../assets/image/home.png";
 import { products } from "../../starting-folder/data/products";
 export function HomePage() {
+  
+    axios.get('http://localhost:3000/api/products')
+        .then((response) => {
+            console.log(response.data);
+        });
   return (
     <>
       <title>Ecommerce Project</title>
