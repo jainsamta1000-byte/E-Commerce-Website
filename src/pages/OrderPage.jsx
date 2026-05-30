@@ -3,12 +3,12 @@ import { Header } from '../Components/Header';
 import { Link } from 'react-router-dom';
 import buyAgainIcon from '../assets/image/icons/buy-again.png';
 import  order from '../assets/image/order.png';
-export function OrderPage() {
+export function OrderPage({cart}) {
   return (
     <>
       <title>Orders</title>
       <link rel="icon" type="image/png" href={order} />
-        <Header />
+        <Header cart={cart}  />
         
       <div className="orders-page">
         <div className="page-title">Your Orders</div>

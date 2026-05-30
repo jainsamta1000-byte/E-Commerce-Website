@@ -1,8 +1,8 @@
 import { HomePage } from "./pages/Home-page";
+import { CheckoutPage } from "./pages/Checkout/CheckoutPage";
 import { Routes, Route } from "react-router-dom";
 import axios from "axios";
 import { useEffect, useState } from "react";
-import { CheckoutPage } from "./pages/Checkout/CheckoutPage";
 import { OrderPage } from "./pages/OrderPage";
 import { ErrorPage } from "./pages/ErrorPage";
 import { TrackingPage } from "./pages/TrackingPage";
@@ -20,7 +20,7 @@ function App() {
     <Routes>
       <Route path="/" element={<HomePage cart={cart} />} />
       <Route path="checkout" element={<CheckoutPage cart={cart} />} />
-      <Route path="orders" element={<OrderPage />} />
+      <Route path="orders" element={<OrderPage cart={cart}/>} />
       <Route path="track" element={<TrackingPage />} />
       <Route path="*" element={<ErrorPage />} />
     </Routes>

@@ -5,6 +5,7 @@ import axios from "axios";
 import { useEffect, useState } from "react";
 import checkmarkIcon from "../assets/image/icons/checkmark.png";
 import home from "../assets/image/home.png";
+
 export function HomePage({cart}) {
   const [products, setProducts] = useState([]);
   useEffect(() => {
