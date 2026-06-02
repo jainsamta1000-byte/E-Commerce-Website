@@ -4,7 +4,7 @@ import logo from '../../assets/image/logo.png';
 import mobileLogo from '../../assets/image/mobile-logo.png';
 import checkoutLockIcon from '../../assets/image/icons/checkout-lock-icon.png';
 
-export function CheckoutHeader() {
+export function CheckoutHeader({ cart }) {
 
   return (
     <div className="checkout-header">
@@ -19,7 +19,7 @@ export function CheckoutHeader() {
         <div className="checkout-header-middle-section">
           Checkout (
           <Link className="return-to-home-link" to="/">
-            3 items
+            {cart.length} items
           </Link>
           )
         </div>
