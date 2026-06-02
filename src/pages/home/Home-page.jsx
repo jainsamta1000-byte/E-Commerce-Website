@@ -7,12 +7,16 @@ import home from "../../assets/image/home.png";
 
 export function HomePage({cart}) {
   const [products, setProducts] = useState([]);
-  useEffect(() => {
-     axios.get('/api/products')
-        .then((response) => {
-            setProducts(response.data);
-        });
-     }, []);
+ useEffect(() => {
+  (async () => {
+    try {
+      const response = await axios.get('/api/products');
+      setProducts(response.data);
+    } catch (error) {
+      console.error("Failed to fetch products:", error);
+    }
+  })();
+}, []);
   return (
     <>
       <title>Ecommerce Project</title>

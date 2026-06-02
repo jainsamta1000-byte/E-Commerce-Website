@@ -9,24 +9,19 @@ export function CheckoutPage({ cart }) {
   const [deliveryOptions, setDeliveryOptions] = useState([]);
   const [paymentSummary, setPaymentSummary] = useState(null);
   useEffect(() => {
-    axios
-      .get("/api/delivery-options?expand=estimatedDeliveryTime")
-      .then((Response) => {
-        setDeliveryOptions(Response.data);
-      })
-      .catch((reject) => {
-        console.log(reject.data);
-      });
+    (async () => {
+      const response = await axios.get(
+        "/api/delivery-options?expand=estimatedDeliveryTime",
+      );
 
-    axios
-      .get("/api/payment-summary")
-      .then((Response) => {
-        setPaymentSummary(Response.data);
-        console.log(Response.data);
-      })
-      .catch((reject) => {
-        console.log(reject.data);
-      });
+      setDeliveryOptions(response.data);
+    })();
+
+    (async () => {
+      const response = await axios.get("/api/payment-summary");
+
+      setPaymentSummary(response.data);
+    })();
   }, []);
   return (
     <>
@@ -135,13 +130,13 @@ export function CheckoutPage({ cart }) {
             <div className="payment-summary-title">Payment Summary</div>
             {paymentSummary && (
               <>
-            <div className="payment-summary-row">
-              <div>Items ({paymentSummary.totalItems}):</div>
-              <div className="payment-summary-money">
-                {formatMoney(paymentSummary.productCostCents)}
-              </div>
-            </div>
-        
+                <div className="payment-summary-row">
+                  <div>Items ({paymentSummary.totalItems}):</div>
+                  <div className="payment-summary-money">
+                    {formatMoney(paymentSummary.productCostCents)}
+                  </div>
+                </div>
+
                 <div className="payment-summary-row">
                   <div>Shipping & handling:</div>
                   <div className="payment-summary-money">

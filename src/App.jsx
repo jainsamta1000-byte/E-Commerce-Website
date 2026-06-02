@@ -11,10 +11,14 @@ import "./App.css";
 function App() {
   const [cart, setCart] = useState([]);
     useEffect(() => {
-      axios.get('/api/cart-items?expand=product')
-        .then((response) => {
+      (async () => {
+        try {
+          const response = await axios.get('/api/cart-items?expand=product');
           setCart(response.data);
-        });
+        } catch (error) {
+          console.error("Failed to fetch cart items:", error);
+        }
+      })();
     }, []);
   return (
     <Routes>
