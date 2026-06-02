@@ -1,9 +1,9 @@
-import { HomePage } from "./pages/Home-page";
+import { HomePage } from "./pages/home/Home-page";
 import { CheckoutPage } from "./pages/Checkout/CheckoutPage";
 import { Routes, Route } from "react-router-dom";
 import axios from "axios";
 import { useEffect, useState } from "react";
-import { OrderPage } from "./pages/OrderPage";
+import { OrderPage } from "./pages/order/OrderPage";
 import { ErrorPage } from "./pages/ErrorPage";
 import { TrackingPage } from "./pages/TrackingPage";
 import "./App.css";

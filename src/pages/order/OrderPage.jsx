@@ -1,12 +1,12 @@
 import "./OrderPage.css";
-import { Header } from "../Components/Header";
+import { Header } from "../../Components/Header";
 import axios from "axios";
 import dayjs from "dayjs";
 import { useEffect, useState } from "react";
 import { Link } from "react-router-dom";
-import { formatMoney } from "../utility/utility";
-import buyAgainIcon from "../assets/image/icons/buy-again.png";
-import order from "../assets/image/order.png";
+import { formatMoney } from "../../utility/utility";
+import buyAgainIcon from "../../assets/image/icons/buy-again.png";
+import order from "../../assets/image/order.png";
 export function OrderPage({ cart }) {
   const [orders, setOrders] = useState([]);
   useEffect(() => {
