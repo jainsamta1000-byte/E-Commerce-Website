@@ -5,7 +5,7 @@ import { useEffect, useState } from "react";
 import { ProductGrid } from "./ProductGrid";
 import home from "../../assets/image/home.png";
 
-export function HomePage({cart}) {
+export function HomePage({cart, loadCart}) {
   const [products, setProducts] = useState([]);
  useEffect(() => {
   (async () => {
@@ -21,9 +21,9 @@ export function HomePage({cart}) {
     <>
       <title>Ecommerce Project</title>
       <link rel="icon" type="image/png" href={home} />
-      <Header cart={cart} />
+      <Header cart={cart}  />
       <div className="home-page">
-        <ProductGrid products={products} />
+        <ProductGrid products={products} loadCart={loadCart} />
       </div>
     </>
   );

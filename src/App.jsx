@@ -9,23 +9,26 @@ import { TrackingPage } from "./pages/TrackingPage";
 import "./App.css";
 
 function App() {
+
   const [cart, setCart] = useState([]);
-    useEffect(() => {
-      (async () => {
+  const loadCart = async () => {
         try {
           const response = await axios.get('/api/cart-items?expand=product');
           setCart(response.data);
         } catch (error) {
           console.error("Failed to fetch cart items:", error);
         }
-      })();
+      };
+    useEffect(() => {
+      // eslint-disable-next-line react-hooks/set-state-in-effect
+      loadCart();
     }, []);
   return (
     <Routes>
-      <Route path="/" element={<HomePage cart={cart} />} />
+      <Route path="/" element={<HomePage cart={cart} loadCart={loadCart} />} />
       <Route path="checkout" element={<CheckoutPage cart={cart} />} />
-      <Route path="orders" element={<OrderPage cart={cart}/>} />
-      <Route path="track" element={<TrackingPage />} />
+      <Route path="orders" element={<OrderPage cart={cart} loadCart={loadCart} />} />
+      <Route path="track/:orderId/:productId" element={<TrackingPage cart={cart} loadCart={loadCart} />} />
       <Route path="*" element={<ErrorPage />} />
     </Routes>
   );
