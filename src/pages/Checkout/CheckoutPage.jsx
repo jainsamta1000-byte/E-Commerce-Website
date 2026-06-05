@@ -5,7 +5,7 @@ import { CheckoutHeader } from "./CheckoutHeader";
 import trolly from "../../assets/image/cart.png";
 import { PaymentSummary } from "./PaymentSummary";
 import { OrderSummary } from "./OrderSummary";
-export function CheckoutPage({ cart }) {
+export function CheckoutPage({ cart , loadCart}) {
   const [deliveryOptions, setDeliveryOptions] = useState([]);
   const [paymentSummary, setPaymentSummary] = useState(null);
   useEffect(() => {
@@ -22,7 +22,7 @@ export function CheckoutPage({ cart }) {
 
       setPaymentSummary(response.data);
     })();
-  }, []);
+  }, [cart]);
   return (
     <>
       <title>Checkout</title>
@@ -32,7 +32,7 @@ export function CheckoutPage({ cart }) {
         <div className="page-title">Review your order</div>
 
         <div className="checkout-grid">
-         <OrderSummary cart={cart} deliveryOptions={deliveryOptions} />
+         <OrderSummary cart={cart} loadCart={loadCart} deliveryOptions={deliveryOptions} />
         <PaymentSummary paymentSummary={paymentSummary} />
         </div>
       </div>
