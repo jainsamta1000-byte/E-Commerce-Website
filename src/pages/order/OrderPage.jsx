@@ -4,7 +4,7 @@ import axios from "axios";
 import { OrderGrid } from "./OrderGrid";
 import { useEffect, useState } from "react";
 import order from "../../assets/image/order.png";
-export function OrderPage({ cart }) {
+export function OrderPage({ cart , products ,loadCart}) {
   const [orders, setOrders] = useState([]);
   useEffect(() => {
     axios.get("/api/orders?expand=products").then((response) => {
@@ -20,7 +20,7 @@ export function OrderPage({ cart }) {
 
       <div className="orders-page">
         <div className="page-title">Your Orders</div>
-        <OrderGrid orders={orders} />
+        <OrderGrid orders={orders } products={products}loadCart={loadCart} />
       </div>
     </>
   );

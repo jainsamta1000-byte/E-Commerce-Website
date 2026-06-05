@@ -23,11 +23,22 @@ function App() {
       // eslint-disable-next-line react-hooks/set-state-in-effect
       loadCart();
     }, []);
+      const [products, setProducts] = useState([]);
+     useEffect(() => {
+      (async () => {
+        try {
+          const response = await axios.get('/api/products');
+          setProducts(response.data);
+        } catch (error) {
+          console.error("Failed to fetch products:", error);
+        }
+      })();
+    }, []);
   return (
     <Routes>
-      <Route path="/" element={<HomePage cart={cart} loadCart={loadCart} />} />
+      <Route path="/" element={<HomePage cart={cart} loadCart={loadCart} products={products} />} />
       <Route path="checkout" element={<CheckoutPage cart={cart} loadCart={loadCart} />} />
-      <Route path="orders" element={<OrderPage cart={cart} loadCart={loadCart} />} />
+      <Route path="orders" element={<OrderPage cart={cart} loadCart={loadCart} products={products}/>} />
       <Route path="track/:orderId/:productId" element={<TrackingPage cart={cart} loadCart={loadCart} />} />
       <Route path="*" element={<ErrorPage />} />
     </Routes>
