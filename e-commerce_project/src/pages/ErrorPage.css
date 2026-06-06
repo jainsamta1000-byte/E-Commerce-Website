@@ -1,0 +1,48 @@
+.error-page {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+    font-family: 'Inter', system-ui, sans-serif; /* Cleaner font */
+    background-color: #fafafa;
+    color: #1a1a1a;
+    padding: 20px;
+    animation: fadeIn 0.5s ease-out;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(10px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+.error-page h1 {
+    font-size: 8rem;
+    font-weight: 800;
+    margin: 0;
+    background: linear-gradient(to bottom, #ff4757, #ff6b81);
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.error-page p {
+    font-size: 1.25rem;
+    color: #666;
+    margin: 10px 0 30px;
+}
+
+.home-link {
+    padding: 12px 24px;
+    background: #1a1a1a;
+    color: white;
+    text-decoration: none;
+    border-radius: 8px;
+    font-weight: 500;
+    transition: transform 0.2s, background 0.2s;
+}
+
+.home-link:hover {
+    background: #333;
+    transform: translateY(-2px);
+}

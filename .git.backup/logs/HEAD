@@ -1,0 +1,35 @@
+0000000000000000000000000000000000000000 f27a01bdf53481140dfb76de266aa57dd380c9b5 Samta jain <jainsamta1000@gmail.com> 1779898591 +0530	commit (initial): Move the homePage into react
+f27a01bdf53481140dfb76de266aa57dd380c9b5 cf6a4fa8030137cd8daf42ecd3b7b8bd2e36f49c Samta jain <jainsamta1000@gmail.com> 1779945675 +0530	commit: create multiple pages with react-router
+cf6a4fa8030137cd8daf42ecd3b7b8bd2e36f49c 57c43ff951f5526bc6a256672168fc5a516758f4 Samta jain <jainsamta1000@gmail.com> 1779947013 +0530	commit: Move Checkout page into react
+57c43ff951f5526bc6a256672168fc5a516758f4 3e714a4a3bbd9d3fe804d9584ac8c69a648be5ca Samta jain <jainsamta1000@gmail.com> 1779947501 +0530	commit: Update links to match the Router
+3e714a4a3bbd9d3fe804d9584ac8c69a648be5ca ea4cd98b42761d01ae80507f27d6e350184d6a73 Samta jain <jainsamta1000@gmail.com> 1779948117 +0530	commit: Moves order page to react
+ea4cd98b42761d01ae80507f27d6e350184d6a73 5fc2a29396c5e4cff2cf630c765c1d8af7eedc10 Samta jain <jainsamta1000@gmail.com> 1779965713 +0530	commit: Split header into a component and use Link
+5fc2a29396c5e4cff2cf630c765c1d8af7eedc10 66976c418243486b18b6659e92327d6316876528 Samta jain <jainsamta1000@gmail.com> 1779966249 +0530	commit: Refactor Checkout components and styles into a dedicated folder structure
+66976c418243486b18b6659e92327d6316876528 61b197e39aa572e04e64d95f111a03832185cf8c Samta jain <jainsamta1000@gmail.com> 1779966931 +0530	commit: Replace Link with NavLink in Header component and update styles for active orders link
+61b197e39aa572e04e64d95f111a03832185cf8c 6ce98273bc92072be84f9f1dc0e64f64216abc61 Samta jain <jainsamta1000@gmail.com> 1779969353 +0530	commit: Change the favicon for each page
+6ce98273bc92072be84f9f1dc0e64f64216abc61 428aad8af8dd56928b6f05c06dff0e0bafb4fbe4 Samta jain <jainsamta1000@gmail.com> 1779969828 +0530	commit: Add TrackingPage component and update routing; remove old tracking files
+428aad8af8dd56928b6f05c06dff0e0bafb4fbe4 b2e0e388502e1aa679e4eb35c5df8bf9155be2aa Samta jain <jainsamta1000@gmail.com> 1779979651 +0530	commit: Add ErrorPage component with styling for 404 errors
+b2e0e388502e1aa679e4eb35c5df8bf9155be2aa fd024a80f74736db3cc452085408ae2a868fd976 Samta jain <jainsamta1000@gmail.com> 1779982209 +0530	commit: Refactor HomePage component to dynamically render products from data; update styles for better layout
+fd024a80f74736db3cc452085408ae2a868fd976 c2afdfb2e6b283254a9ea13ad55af14c3a5eb5d0 Samta jain <jainsamta1000@gmail.com> 1779983330 +0530	commit: Add ecommerce backend
+c2afdfb2e6b283254a9ea13ad55af14c3a5eb5d0 64a52d4b0ee9ce8fc588b5a38b7056d543c88530 Samta jain <jainsamta1000@gmail.com> 1780027309 +0530	commit: Use axios to fetch the data
+64a52d4b0ee9ce8fc588b5a38b7056d543c88530 043a8e9bcf4c73b6acbba34baea1fec8d938d288 Samta jain <jainsamta1000@gmail.com> 1780029020 +0530	commit: use data from the backend to generate the html
+043a8e9bcf4c73b6acbba34baea1fec8d938d288 5921839643e8fcdbfc262bb4439fb9dc398c3c18 Samta jain <jainsamta1000@gmail.com> 1780030019 +0530	commit: get cart from backend and display cart quantity
+5921839643e8fcdbfc262bb4439fb9dc398c3c18 b86472111331baef3d65574e560a4ff4b093f83f Samta jain <jainsamta1000@gmail.com> 1780030757 +0530	commit: add server proxy config for /api and /images
+b86472111331baef3d65574e560a4ff4b093f83f c77dae50010ad20695491fa4ce8e552309fb4135 Samta jain <jainsamta1000@gmail.com> 1780031167 +0530	commit: lift cart up and share it between different pages
+c77dae50010ad20695491fa4ce8e552309fb4135 2ece41bc76452de280ea5f12598dfa1911bd16d8 Samta jain <jainsamta1000@gmail.com> 1780055134 +0530	commit: Add html on checkout page
+2ece41bc76452de280ea5f12598dfa1911bd16d8 bc79afcd4cde2e82575084218fb4dcd9e61c775d Samta jain <jainsamta1000@gmail.com> 1780137895 +0530	commit: update html on checkout page
+bc79afcd4cde2e82575084218fb4dcd9e61c775d e64c5c7ad59a6e62241034a51cc741f85038a0ff Samta jain <jainsamta1000@gmail.com> 1780328439 +0530	commit: Generate the html for delivery options
+e64c5c7ad59a6e62241034a51cc741f85038a0ff 98092d09df987fa8c242e9eb2c9342d4207d0757 Samta jain <jainsamta1000@gmail.com> 1780331440 +0530	commit: Generate html for the payment summary
+98092d09df987fa8c242e9eb2c9342d4207d0757 966fcaa5a93a4d76d7d46f6d46572b9baaa47d95 Samta jain <jainsamta1000@gmail.com> 1780374687 +0530	commit: Generate the HTMl for order page
+966fcaa5a93a4d76d7d46f6d46572b9baaa47d95 fd9d9b9427113457d8543d93d61eef37a0374883 Samta jain <jainsamta1000@gmail.com> 1780376932 +0530	commit: Seperate into smalller components
+fd9d9b9427113457d8543d93d61eef37a0374883 36918633e6deec8c78a1906f4c051a5da7648d9b Samta jain <jainsamta1000@gmail.com> 1780379094 +0530	commit: Convert home and checkout async await
+36918633e6deec8c78a1906f4c051a5da7648d9b d5e1d14dc4a1561db603eb61f91b7ae45e096571 Samta jain <jainsamta1000@gmail.com> 1780394279 +0530	commit: Seperate Order page into samller components
+d5e1d14dc4a1561db603eb61f91b7ae45e096571 0bd118c4ee054e70f5f1fd850cabb0fc70a6b9ae Samta jain <jainsamta1000@gmail.com> 1780394449 +0530	commit: made some more component from order page
+0bd118c4ee054e70f5f1fd850cabb0fc70a6b9ae 865bbb390baae90543d614989c57cca511eb41f4 Samta jain <jainsamta1000@gmail.com> 1780394989 +0530	commit: Seperate Component for checkout page
+865bbb390baae90543d614989c57cca511eb41f4 c720b60f11aae7b79a1c63559dddcfde27873ac5 Samta jain <jainsamta1000@gmail.com> 1780588986 +0530	commit: Create add to cart feature
+c720b60f11aae7b79a1c63559dddcfde27873ac5 2995237d52100bc4f07b81f505b146e057400c49 Samta jain <jainsamta1000@gmail.com> 1780633986 +0530	commit: Create Update delivery option
+2995237d52100bc4f07b81f505b146e057400c49 0df45828b6c521af39e7eff6d8cd7fe1fae9d723 Samta jain <jainsamta1000@gmail.com> 1780634488 +0530	commit: create delete itmes from cart feature in checkout page
+0df45828b6c521af39e7eff6d8cd7fe1fae9d723 32ba58d789b0dc9ad112fddd76ffc50e1ba8ddca Samta jain <jainsamta1000@gmail.com> 1780636165 +0530	commit: make a place order button work
+32ba58d789b0dc9ad112fddd76ffc50e1ba8ddca 33a3b1ae513b6509287965c908d3f81ac9e2b942 Samta jain <jainsamta1000@gmail.com> 1780671284 +0530	commit: Add a check icon when order placed
+33a3b1ae513b6509287965c908d3f81ac9e2b942 7659bd57e881b5a06487f1131615e1638ec5610f Samta jain <jainsamta1000@gmail.com> 1780721871 +0530	commit: Create searchbar work in real time and unit test for formate money
+7659bd57e881b5a06487f1131615e1638ec5610f 13ce687de0361e60228645298b90758b3d2f639b Samta jain <jainsamta1000@gmail.com> 1780725252 +0530	commit: Create unit test for format money
